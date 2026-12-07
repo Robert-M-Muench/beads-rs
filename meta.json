@@ -2,11 +2,11 @@
   "format_version": 2,
   "root_slug": "beads-rs",
   "last_write_stamp": [
-    1796655686005,
+    1796656076887,
     1
   ],
-  "state_sha256": "4724f1d57d1ff617395bd6f2dc2b73af2804ed408274c28f169b54830659cf3e",
+  "state_sha256": "4b8a7e51bcccdbe171d0147e81bb3fe7510805416383661fa9adad01af6a2f08",
   "tombstones_sha256": "78f346e5d4393fa7db5c22b969fccea2863689b7cd8d63e710baa53c1b4af34f",
   "deps_sha256": "928d85e7e7681ff761759b0061aa857cb964f34642f948245d2bcdbd00989ac3",
-  "notes_sha256": "4f7da3e183fa78da962b1ea2133eb013310c5eb1c2e962b0ec596d81047dd307"
+  "notes_sha256": "f05f08e88b9a59c19e8fbf2e80e03455af284c76ebafaa8407c0eac7720afc5f"
 }
